@@ -1,0 +1,57 @@
+{
+  "title": "The Wonderful World of Mickey Mouse: Steamboat Silly",
+  "description": "Mickey dan kawan-kawan menghentikan ratusan versi rol film Mickey yang membawa malapetaka bagi kota.",
+  "tags": [
+    "The Wonderful World of Mickey Mouse",
+    "Spesial"
+  ],
+  "sourceFile": "The Wonderful World of Mickey Mouse Steamboat Sill.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 3,
+      "default": true
+    },
+    {
+      "id": "indonesia_2",
+      "lang": "id",
+      "label": "Indonesia #2",
+      "file": "subs/indonesia_2.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 73,
+      "default": false
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 117,
+      "default": false
+    }
+  ],
+  "posterSource": "disneyplus:M2E5:019a7cce-30dd-7177-b36e-28478543a5c6",
+  "createdAt": "2026-01-01T10:02:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
